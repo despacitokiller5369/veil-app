@@ -1,38 +1,220 @@
+body {
+  background-color: #282c34;
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  overflow-x: hidden;
+}
+
 .App {
   text-align: center;
+  max-width: 728px;
+  margin: 0 auto;
+  padding: 10px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.App header {
+  background-color: #181717;
+  height: 10vh;
+  min-height: 50px;
+  color: white;
+  position: fixed;
+  width: 100%;
+  max-width: 728px;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 99;
+  padding: 10px;
+  box-sizing: border-box;
+  border-bottom: 2px solid #6649b8; /* Added bottom border for style */
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.App section {
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  min-height: 100vh;
+  background-color: #282c34;
+  padding-top: 10vh;
+}
+
+main {
+  padding: 10px;
+  height: 80vh;
+  margin: 10vh 0 10vh;
+  overflow-y: scroll;
+  display: flex;
+  flex-direction: column;
+}
+
+main::-webkit-scrollbar {
+  width: 0.25rem;
+}
+
+main::-webkit-scrollbar-track {
+  background: #1e1e24;
+}
+
+main::-webkit-scrollbar-thumb {
+  background: #6649b8;
+  border-radius: 10px;
+}
+
+form {
+  height: 10vh;
+  position: fixed;
+  bottom: 0;
+  background-color: #181717;
+  width: 100%;
+  max-width: 728px;
+  display: flex;
+  font-size: 1.5rem;
+  border-top: 2px solid #6649b8; /* Border for styling */
+}
+
+form button {
+  width: 20%;
+  background-color: #6649b8;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #5538a3; /* Lighter color on hover */
+}
+
+header button {
+  background-color: #6649b8; /* Use a vibrant color for better contrast */
+  border: none;
   color: white;
+  padding: 15px 32px;
+  text-align: center;
+  cursor: pointer;
+  font-size: 1.25rem;
+  border-radius: 25px; /* Rounded corners */
+  transition: background-color 0.3s ease;
 }
 
-.App-link {
-  color: #61dafb;
+/* Hover effect */
+header button:hover {
+  background-color: #5538a3; /* Slightly lighter on hover */
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+input {
+  line-height: 1.5;
+  width: 80%;
+  font-size: 1.5rem;
+  background: #3a3a3a;
+  color: white;
+  outline: none;
+  border: none;
+  padding: 0 10px;
+  border-radius: 25px 0 0 25px;
+  transition: background-color 0.3s ease;
+}
+
+input:focus {
+  background-color: #4a4a4a;
+}
+
+button {
+  background-color: #6649b8; /* Use a vibrant color for better contrast */
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  cursor: pointer;
+  font-size: 1.25rem;
+  border-radius: 25px; /* Rounded corners */
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect */
+button:hover {
+  background-color: #5538a3; /* Slightly lighter on hover */
+}
+
+/* Disabled button style */
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.sign-in {
+  color: #282c34;
+  background: white;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+ul, li {
+  text-align: left;
+  list-style: none;
+  padding: 0;
+}
+
+p {
+  max-width: 500px;
+  margin-bottom: 12px;
+  line-height: 24px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  position: relative;
+  color: white;
+  word-wrap: break-word; /* Prevent long words from breaking layout */
+}
+
+.message {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.sent {
+  flex-direction: row-reverse;
+}
+
+.sent p {
+  color: white;
+  background: #0b93f6;
+  align-self: flex-end;
+  text-align: right;
+}
+
+.received p {
+  background: #e5e5ea;
+  color: black;
+  text-align: left;
+}
+
+.timestamp {
+  font-size: 0.8rem; /* Smaller font size */
+  color: #888; /* Light gray color for timestamp */
+  margin-left: auto; /* Align timestamps to the right */
+  padding: 5px 0; /* Vertical spacing */
+  white-space: nowrap; /* Prevent wrapping */
+}
+
+img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin: 2px 5px;
+}
+
+@media (max-width: 768px) {
+  .App header, form {
+    max-width: 100%;
+    padding: 10px;
   }
-  to {
-    transform: rotate(360deg);
+
+  form button, input {
+    font-size: 1.25rem;
+  }
+
+  p {
+    font-size: 1rem;
   }
 }

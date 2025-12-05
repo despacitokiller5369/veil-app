@@ -1,9 +1,9 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "Veil",
+  "name": "Veil a private messaging platform for the web",
   "icons": [
     {
-      "src": "favicon.ico",
+      "src": "temp_logo.ico",
       "sizes": "64x64 32x32 24x24 16x16",
       "type": "image/x-icon"
     },
